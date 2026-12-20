@@ -190,6 +190,16 @@
   }
 }
 ._project_ .projlinks a {
+  display: flex !important;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  border: 1px solid #ffffff;
   text-decoration: none;
 }
 @media only screen and (min-width: 1024px) {
