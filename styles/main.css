@@ -199,7 +199,7 @@
   width: 2.25rem;
   height: 2.25rem;
   border-radius: 50%;
-  border: 1px solid #ffffff;
+  background-color: #ffffff;
   text-decoration: none;
 }
 @media only screen and (min-width: 1024px) {
